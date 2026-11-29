@@ -5,14 +5,15 @@ from adafruit_servokit import ServoKit
 kit = ServoKit(channels=16)
 
 while True:
-    # Move servo on channel 0 to 0 degrees
-    kit.servo[0].angle = 0
-    time.sleep(1)
+    for i in range(16):
+        # Move servo on channel 0 to 0 degrees
+        kit.servo[i].angle = 0
+        time.sleep(1)
 
-    # Move servo on channel 0 to 90 degrees
-    kit.servo[0].angle = 90
-    time.sleep(1)
+        # Move servo on channel 0 to 90 degrees
+        kit.servo[i].angle = 90
+        time.sleep(1)
 
-    # Move servo on channel 0 to 180 degrees
-    kit.servo[0].angle = 180
-    time.sleep(1)
+        # Move servo on channel 0 to 180 degrees
+        kit.servo[i].angle = 180
+        time.sleep(1)
